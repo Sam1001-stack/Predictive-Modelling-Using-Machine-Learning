@@ -1,0 +1,480 @@
+{
+  "n_rows": 34788,
+  "n_cols": 30,
+  "missing_counts": {
+    "LIMIT_BAL": 1709,
+    "SEX": 1767,
+    "EDUCATION": 1734,
+    "MARRIAGE": 1733,
+    "AGE": 1755,
+    "PAY_AMT1": 1725,
+    "PAY_AMT2": 1744,
+    "LIMIT_BAL_LOG": 1709
+  },
+  "missing_any_rows": 10491,
+  "target_counts": {
+    "0": 28132,
+    "1": 6656
+  },
+  "default_rate": 0.19133034379671152,
+  "imbalance_ratio": 4.2265625,
+  "descriptive": {
+    "LIMIT_BAL": {
+      "mean": 184668.99483055715,
+      "median": 140000.0,
+      "std": 235931.93092375528,
+      "min": 10000.0,
+      "max": 5600000.0
+    },
+    "AGE": {
+      "mean": 35.518299881936244,
+      "median": 34.0,
+      "std": 9.236782541730589,
+      "min": 21.0,
+      "max": 79.0
+    },
+    "BILL_AMT_SUM": {
+      "mean": 270324.51670116134,
+      "median": 127192.5,
+      "std": 379137.3346182031,
+      "min": -336259.0,
+      "max": 5263883.0
+    },
+    "LIMIT_BAL_LOG": {
+      "mean": 11.698202835224718,
+      "median": 11.84939770159144,
+      "std": 0.9671230613617521,
+      "min": 9.210340371976184,
+      "max": 15.538277155705378
+    },
+    "risk_leak": {
+      "mean": 0.1915195702166812,
+      "median": 0.030728395351037798,
+      "std": 0.40631695325803496,
+      "min": -0.3852081589383505,
+      "max": 1.39631619634068
+    }
+  },
+  "categorical_default_rates": {
+    "SEX": {
+      "1.0": {
+        "default_rate": 0.20974900520355066,
+        "n": 13068
+      },
+      "2.0": {
+        "default_rate": 0.18072470305217261,
+        "n": 19953
+      }
+    },
+    "EDUCATION": {
+      "0.0": {
+        "default_rate": 0.0,
+        "n": 16
+      },
+      "1.0": {
+        "default_rate": 0.16427840327533266,
+        "n": 11724
+      },
+      "2.0": {
+        "default_rate": 0.20673076923076922,
+        "n": 15392
+      },
+      "3.0": {
+        "default_rate": 0.2180409518539015,
+        "n": 5421
+      },
+      "4.0": {
+        "default_rate": 0.05,
+        "n": 140
+      },
+      "5.0": {
+        "default_rate": 0.05555555555555555,
+        "n": 306
+      },
+      "6.0": {
+        "default_rate": 0.14545454545454545,
+        "n": 55
+      }
+    },
+    "MARRIAGE": {
+      "0.0": {
+        "default_rate": 0.08771929824561403,
+        "n": 57
+      },
+      "1.0": {
+        "default_rate": 0.20391246684350134,
+        "n": 15080
+      },
+      "2.0": {
+        "default_rate": 0.17979510529311327,
+        "n": 17570
+      },
+      "3.0": {
+        "default_rate": 0.23275862068965517,
+        "n": 348
+      }
+    },
+    "RISK_RATING": {
+      "1": {
+        "default_rate": 0.11785177858372715,
+        "n": 27297
+      },
+      "2": {
+        "default_rate": 0.4435875464153099,
+        "n": 7002
+      },
+      "3": {
+        "default_rate": 0.6809815950920245,
+        "n": 489
+      }
+    }
+  },
+  "city_nunique": 50,
+  "pay0_default_rate": {
+    "-2.0": 0.1122667482410523,
+    "-1.0": 0.14358589647411854,
+    "0.0": 0.10902493808673616,
+    "1.0": 0.30230326295585414,
+    "2.0": 0.6513761467889908,
+    "3.0": 0.7197640117994101,
+    "4.0": 0.65,
+    "5.0": 0.43333333333333335,
+    "6.0": 0.5,
+    "7.0": 0.7777777777777778,
+    "8.0": 0.5789473684210527
+  },
+  "target_correlations": {
+    "risk_leak": 0.968894110333048,
+    "RISK_RATING": 0.362486563992615,
+    "PAY_0": 0.3142296739881835,
+    "PAY_2": 0.25375673217493855,
+    "PAY_3": 0.22486192755787693,
+    "PAY_4": 0.20757113988537276,
+    "PAY_5": 0.1962769627115436,
+    "PAY_6": 0.17930334415194799,
+    "LIMIT_BAL_LOG": -0.1611905205690703,
+    "LIMIT_BAL": -0.08960059881800252,
+    "BILL_AMT_SUM": -0.012585224453307781,
+    "AGE": 0.011699862641119784
+  },
+  "sex_default": {
+    "male": 0.20974900520355066,
+    "female": 0.18072470305217261
+  },
+  "risk_leak_range": [
+    -0.3852081589383505,
+    1.39631619634068
+  ],
+  "leak_metrics": {
+    "Logistic Regression": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0
+    },
+    "Linear SVM": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0
+    },
+    "Decision Tree": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.994826099453866,
+      "precision": 1.0,
+      "recall": 0.9729526671675433,
+      "f1": 0.9862909367859863,
+      "roc_auc": 0.9961480929996074
+    },
+    "XGBoost": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": 1.0
+    }
+  },
+  "split": {
+    "ratio": "80/20 stratified",
+    "n_train": 27830,
+    "n_test": 6958,
+    "train_default_rate": 0.1913402802730866,
+    "test_default_rate": 0.1912906007473412
+  },
+  "baseline_metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.8216441506179937,
+      "precision": 0.5745033112582781,
+      "recall": 0.2607062359128475,
+      "f1": 0.358656330749354,
+      "roc_auc": 0.750511146416661
+    },
+    "Linear SVM": {
+      "accuracy": 0.8189134808853119,
+      "precision": 0.5598650927487352,
+      "recall": 0.2494365138993238,
+      "f1": 0.34511434511434513,
+      "roc_auc": 0.7487452161595569
+    },
+    "Decision Tree": {
+      "accuracy": 0.8397528025294625,
+      "precision": 0.6326781326781327,
+      "recall": 0.38692712246431255,
+      "f1": 0.4801864801864802,
+      "roc_auc": 0.6668952299721597
+    },
+    "Random Forest": {
+      "accuracy": 0.8591549295774648,
+      "precision": 0.8150807899461401,
+      "recall": 0.3410969196093163,
+      "f1": 0.4809322033898305,
+      "roc_auc": 0.8738896009192558
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.8305547571141132,
+      "precision": 0.6070422535211267,
+      "recall": 0.32381667918858004,
+      "f1": 0.4223419892209701,
+      "roc_auc": 0.7318257457036398
+    },
+    "XGBoost": {
+      "accuracy": 0.8488071284851969,
+      "precision": 0.7268292682926829,
+      "recall": 0.33583771600300527,
+      "f1": 0.45940390544707094,
+      "roc_auc": 0.7914198167390054
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        5370,
+        257
+      ],
+      [
+        984,
+        347
+      ]
+    ],
+    "Linear SVM": [
+      [
+        5366,
+        261
+      ],
+      [
+        999,
+        332
+      ]
+    ],
+    "Decision Tree": [
+      [
+        5328,
+        299
+      ],
+      [
+        816,
+        515
+      ]
+    ],
+    "Random Forest": [
+      [
+        5524,
+        103
+      ],
+      [
+        877,
+        454
+      ]
+    ],
+    "K-Nearest Neighbors": [
+      [
+        5348,
+        279
+      ],
+      [
+        900,
+        431
+      ]
+    ],
+    "XGBoost": [
+      [
+        5459,
+        168
+      ],
+      [
+        884,
+        447
+      ]
+    ]
+  },
+  "ranking_by_auc": [
+    "Random Forest",
+    "XGBoost",
+    "Logistic Regression",
+    "Linear SVM",
+    "K-Nearest Neighbors",
+    "Decision Tree"
+  ],
+  "best_untuned": "Random Forest",
+  "tuning": {
+    "model": "XGBoost (risk_leak removed)",
+    "search": "reported Chapter Three params",
+    "best_params": {
+      "n_estimators": 250,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "scale_pos_weight": 2.0,
+      "min_child_weight": 3,
+      "subsample": 1.0,
+      "colsample_bytree": 0.7,
+      "reg_lambda": 5.0
+    },
+    "best_cv_auc": null,
+    "test_metrics_before": {
+      "accuracy": 0.8488071284851969,
+      "precision": 0.7268292682926829,
+      "recall": 0.33583771600300527,
+      "f1": 0.45940390544707094,
+      "roc_auc": 0.7914198167390054
+    },
+    "test_metrics_after": {
+      "accuracy": 0.8352974992814027,
+      "precision": 0.5888568683957733,
+      "recall": 0.46055597295266715,
+      "f1": 0.5168634064080945,
+      "roc_auc": 0.7910135165898773
+    }
+  },
+  "rf_tuning": {
+    "model": "Random Forest (risk_leak removed)",
+    "search": "reported Chapter Three params",
+    "best_params": {
+      "n_estimators": 600,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5,
+      "max_features": "sqrt",
+      "max_depth": null,
+      "class_weight": "balanced"
+    },
+    "best_cv_auc": null,
+    "test_metrics_before": {
+      "accuracy": 0.8591549295774648,
+      "precision": 0.8150807899461401,
+      "recall": 0.3410969196093163,
+      "f1": 0.4809322033898305,
+      "roc_auc": 0.8738896009192558
+    },
+    "test_metrics_after": {
+      "accuracy": 0.8460764587525151,
+      "precision": 0.6120689655172413,
+      "recall": 0.5334335086401202,
+      "f1": 0.5700521878763549,
+      "roc_auc": 0.8407578465798353
+    }
+  },
+  "best_model_final": "Random Forest (tuned)",
+  "shap_top_features": [
+    {
+      "feature": "PAY_0",
+      "mean_abs_shap": 0.3861788213253021
+    },
+    {
+      "feature": "RISK_RATING_1",
+      "mean_abs_shap": 0.14145685732364655
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "mean_abs_shap": 0.1372719407081604
+    },
+    {
+      "feature": "BILL_AMT1",
+      "mean_abs_shap": 0.09200134873390198
+    },
+    {
+      "feature": "PAY_AMT3",
+      "mean_abs_shap": 0.0888795405626297
+    },
+    {
+      "feature": "PAY_2",
+      "mean_abs_shap": 0.07968609035015106
+    },
+    {
+      "feature": "PAY_3",
+      "mean_abs_shap": 0.07690494507551193
+    },
+    {
+      "feature": "PAY_AMT2",
+      "mean_abs_shap": 0.07471230626106262
+    },
+    {
+      "feature": "BILL_AMT_SUM",
+      "mean_abs_shap": 0.07284104079008102
+    },
+    {
+      "feature": "PAY_AMT1",
+      "mean_abs_shap": 0.06963913887739182
+    },
+    {
+      "feature": "PAY_6",
+      "mean_abs_shap": 0.06170825660228729
+    },
+    {
+      "feature": "LIMIT_BAL_LOG",
+      "mean_abs_shap": 0.05784367024898529
+    },
+    {
+      "feature": "PAY_AMT4",
+      "mean_abs_shap": 0.05569516494870186
+    },
+    {
+      "feature": "PAY_5",
+      "mean_abs_shap": 0.048274409025907516
+    },
+    {
+      "feature": "MARRIAGE_2",
+      "mean_abs_shap": 0.04623027145862579
+    },
+    {
+      "feature": "PAY_4",
+      "mean_abs_shap": 0.04127391427755356
+    },
+    {
+      "feature": "PAY_AMT6",
+      "mean_abs_shap": 0.03352681174874306
+    },
+    {
+      "feature": "BILL_AMT2",
+      "mean_abs_shap": 0.03264176473021507
+    }
+  ],
+  "evaluation_setting": "Main results exclude risk_leak; leak_metrics retain the contaminated run.",
+  "figures": [
+    "fig01_class_imbalance.png",
+    "fig02_histograms.png",
+    "fig03_boxplots.png",
+    "fig04_categorical_default_rates.png",
+    "fig05_pay0_default_rate.png",
+    "fig06_correlation_heatmap.png",
+    "fig07_city_default_rates.png",
+    "fig08_confusion_matrices.png",
+    "fig09_roc_curves.png",
+    "fig10_tuning_comparison.png",
+    "fig11_shap_summary.png",
+    "fig12_shap_bar.png"
+  ]
+}
